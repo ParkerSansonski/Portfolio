@@ -1,27 +1,32 @@
-# 👨🏻‍💻 Porfolio para programadores y desarrolladores
+# 🚀 Mi Portafolio Profesional - Alan
 
-<div align="center">
-<a href="https://porfolio.dev/">
-<img src="./public/porfolio.webp">
-</a>
-<p></p>
-</div>
+¡Bienvenido a mi rincón en GitHub! Este proyecto es mi carta de presentación al mundo del desarrollo de software. Aquí comparto mi trayectoria como estudiante de Ingeniería en Sistemas y mis proyectos como desarrollador web.
 
-<div align="center">
+## 👨‍💻 Sobre mí
+Soy estudiante de **Ingeniería en Sistemas** en la **Facultad de Ingeniería Mecánica y Eléctrica (FIME)** de la UANL. Me apasiona construir soluciones web rápidas, eficientes y con un diseño impecable.
 
-![Astro Badge](https://img.shields.io/badge/Astro-FF3E00?logo=astro&logoColor=fff&style=flat)
-![Tailwind CSS Badge](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=fff&style=flat)
-![GitHub stars](https://img.shields.io/github/stars/midudev/porfolio.dev)
-![GitHub PRs](https://img.shields.io/github/issues-pr/midudev/porfolio.dev)
-![GitHub forks](https://img.shields.io/github/forks/midudev/porfolio.dev)
-![GitHub issues](https://img.shields.io/github/issues/midudev/porfolio.dev)
+* 📍 Ubicación: Montemorelos / Monterrey, N.L.
+* 🎓 Institución: Universidad Autónoma de Nuevo León (UANL).
+* 🎯 Objetivo: Desarrollarme profesionalmente en el sector IT en Monterrey.
 
-</div>
+## 🛠️ Tecnologías y Herramientas
+Este portafolio fue construido utilizando el ecosistema moderno de JavaScript para garantizar el mejor rendimiento:
 
-## 🫂 Contribuidores
+* **Framework:** [Astro](https://astro.build/) 🚀
+* **Estilos:** [Tailwind CSS](https://tailwindcss.com/) 🎨
+* **Lenguajes:** HTML5, CSS3, JavaScript (ES6+)
+* **Iconografía:** [Tabler Icons](https://tabler-icons.io/) / Personalizados
 
-<a href="https://github.com/midudev/porfolio.dev/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=midudev/porfolio.dev" />
-</a>
+## 🌟 Características del Proyecto
+-   **Performance:** Optimizado para obtener puntuaciones altas en Lighthouse.
+-   **Responsive Design:** Adaptable a dispositivos móviles, tablets y escritorio.
+-   **Dark/Light Mode:** Implementación nativa de temas.
+-   **Componentes Reutilizables:** Estructura limpia y mantenible con componentes de Astro.
 
-<p></p>
+## 📁 Estructura del Proyecto
+```bash
+/src
+  /components  # Componentes de UI (Hero, Experience, Projects...)
+  /layouts     # Estructura base de las páginas
+  /pages       # Rutas del sitio
+/public        # Imágenes, CV y assets estáticos
