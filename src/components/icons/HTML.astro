@@ -1,0 +1,14 @@
+﻿---
+const { ['class']: className = '', ...props } = Astro.props
+---
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  class={className}
+  viewBox="0 0 24 24"
+  {...props}
+>
+  <path fill="#E34F26" d="M4.5 3.5L3.5L20.5L22.5L21.5 19.5L4.5 3.5Z" />
+  <path fill="#EF652A" d="M12 9.5H19.5L18.5 17.5L12 19.5L5.5 17.5L4.5 9.5H12Z" />
+  <path fill="#fff" d="M12 9.5H19.5L18.5 17.5L12 19.5L5.5 17.5L4.5 9.5H12Z" />
+</svg>

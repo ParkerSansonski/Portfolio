@@ -1,0 +1,36 @@
+---
+import ExperienceItem from "./ExperienceItem.astro"
+const EXPERIENCE = [
+  {
+    date: "Agosto 2023 - Noviembre 2024",
+    title: "Consultor de Tecnologías de la Información",
+    company: "Coppel",
+    description:
+      "Especializado en la remediación de vulnerabilidades en código C++ 2003, me enfoco enidentificar y resolver posibles riesgos de seguridad. Con una atención meticulosa aldetalle, trabajo para proteger y fortalecer aplicaciones desarrolladas en este entornoespecífico.•Sistema Administrativo Jurídico: Remediación de vulnerabilidades en módulosdesarrollados en PHP y JavaScript, implementando prácticas seguras de desarrollo yvalidación de código.•Coppel Pay: Optimización de la seguridad en servicios desarrollados en Java Spring,incluyendo análisis, diagnóstico y solución de problemas críticos para garantizar laintegridad y confidencialidad de los sistemas financieros.",
+  },
+  {
+    date: "Enero 2023 - Junio 2023",
+    title: "Practicante de Desarrollo PHP",
+    company: "Evolucion i3",
+    description:
+      "Diseñé y desarrollé APIs para aplicaciones web utilizando PHP, HTML, CSS, Bootstrap,JavaScript, JQuery y Postman. •Desarrollé ejercicios tanto para el backend como para el frontend utilizando PHP. •Construí aplicaciones en Zoho Creator con scripting Zoho Deluge.  •Elaboré plantillas de facturación electrónica utilizando HTML y CSS.",
+  },
+  {
+    date: "Julio 2022 - Diciembre 2022",
+    title: "Practicante Ingeniería de Software",
+    company: "Denso",
+    description:
+      "Automatización de Procesos de Ingeniería de Calidad Manual: Identifiqué ineficiencias en los flujosde trabajo tradicionales de ingeniería de calidad. Diseñé e implementé plataformas basadas enweb para optimizar estos procesos, lo que resultó en una mayor precisión y tiempos de respuestareducidos. Utilicé una combinación de tecnologías que incluyen:•Desarrollo Front-end: Utilicé HTML, CSS y JavaScript para crear interfaces de usuario intuitivas yproporcionar retroalimentación en tiempo real.•Desarrollo Back-end: Construí aplicaciones robustas del lado del servidor utilizando PHP,garantizando escalabilidad y capacidad de respuesta.•Integración de Bases de Datos: Incorporé MySQL para almacenamiento y recuperación de datos,lo que permitió un seguimiento eficiente de métricas de calidad y datos históricos.",
+  }
+]
+---
+
+<ol class="relative mt-16">
+  {
+    EXPERIENCE.map((experience) => (
+      <li class="">
+        <ExperienceItem {...experience} />
+      </li>
+    ))
+  }
+</ol>
